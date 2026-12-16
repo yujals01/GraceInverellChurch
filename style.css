@@ -1,0 +1,181 @@
+:root {
+    color-scheme: light dark;
+    --bg: #fff;
+    --soft: #eef3f4;
+    --text: #22333b;
+    --head: #1f4456;
+    --gold: #c49a45
+}
+
+@media(prefers-color-scheme:dark) {
+    :root {
+        --bg: #10191d;
+        --soft: #182429;
+        --text: #dde6e9;
+        --head: #a9d0df
+    }
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 "Source Sans 3", system-ui, sans-serif
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Source Serif 4", Georgia, serif;
+    color: var(--head);
+    line-height: 1.2
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.2rem);
+    margin: 0 0 .4em
+}
+
+header {
+    text-align: center;
+    padding: 20px 16px 0
+}
+
+header strong {
+    display: block;
+    font: 600 1.6rem "Source Serif 4", Georgia, serif;
+    color: var(--head)
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background: #1f4456;
+    z-index: 2
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    padding: 13px 20px;
+    border-bottom: 3px solid transparent
+}
+
+nav a:hover,
+nav a[aria-current] {
+    border-color: var(--gold)
+}
+
+section {
+    padding: 48px max(20px, calc(50% - 480px))
+}
+
+.soft {
+    background: var(--soft)
+}
+
+.hero {
+    text-align: center;
+    background: var(--soft);
+    padding-top: 72px;
+    padding-bottom: 72px
+}
+
+.btn {
+    display: inline-block;
+    background: #1f4456;
+    color: #fff;
+    padding: 12px 26px;
+    border: 0;
+    border-radius: 30px;
+    text-decoration: none;
+    font: inherit;
+    cursor: pointer
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 28px
+}
+
+blockquote {
+    margin: 0;
+    border-top: 3px solid var(--gold);
+    padding-top: 12px;
+    font-family: "Source Serif 4", Georgia, serif
+}
+
+cite {
+    display: block;
+    margin-top: 8px;
+    font-weight: 700
+}
+
+.person {
+    text-align: center
+}
+
+.person img {
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border-radius: 110px 110px 8px 8px;
+    background: var(--soft)
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 11px;
+    margin: 4px 0 14px;
+    border: 1px solid #9aabb2;
+    border-radius: 6px;
+    font: inherit;
+    background: var(--bg);
+    color: var(--text)
+}
+
+iframe {
+    width: 100%;
+    height: 380px;
+    border: 0;
+    border-radius: 8px
+}
+
+footer {
+    background: #1f4456;
+    color: #fff;
+    text-align: center;
+    padding: 28px 16px
+}
+
+.center {
+    text-align: center
+}
+
+.map {
+    height: 600px;
+    max-height: 75vh;
+    min-height: 360px;
+    display: block
+}
+
+#f {
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: left
+}
+
+#f .btn {
+    display: block;
+    margin: 0 auto
+}
