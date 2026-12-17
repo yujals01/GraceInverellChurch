@@ -51,6 +51,14 @@ header strong {
     color: var(--head)
 }
 
+.brand-logo {
+    display: block;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 8px;
+    object-fit: contain
+}
+
 nav {
     position: sticky;
     top: 0;
