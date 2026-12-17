@@ -54,9 +54,9 @@ header strong {
 .brand-logo {
     display: block;
     width: 72px;
-    height: 72px;
+    height: auto;
     margin: 0 auto 8px;
-    object-fit: contain
+    max-width: 60vw
 }
 
 nav {
