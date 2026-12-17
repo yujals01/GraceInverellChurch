@@ -13,6 +13,7 @@
         --soft: #182429;
         --text: #dde6e9;
         --head: #a9d0df
+        --warm: #f8f7f4
     }
 }
 
@@ -53,7 +54,7 @@ header strong {
 
 .brand-logo {
     display: block;
-    width: 40px;
+    width: 50px;
     height: auto;
     margin: 0 auto 8px;
     max-width: 60vw
@@ -87,6 +88,9 @@ section {
 
 .soft {
     background: var(--soft)
+}
+.warm {
+    background: var(--warm)
 }
 
 .hero {
